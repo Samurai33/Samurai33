@@ -20,13 +20,13 @@ I'm Thiago "Samurai" Rangel, founder of [N3XUS](https://github.com/N3xusD3v) in 
 
 ## Live in production
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[CyberJust](https://cyberjus.org)** · [repo](https://github.com/Samurai33/CyberJust) | Podcast and site on real Brazilian cybercrime cases, AI-voiced, on 6 platforms | Next.js · Python · Whisper |
-| **[Diário de Bordo](https://db.n3xus.dev)** | Pilot logbook with digital signature (ANAC Res. 458/2017), multi-tenant, LGPD by design | Next.js · Fastify · Supabase |
-| **[Together](https://together.n3xus.dev)** | 3D office for remote teams: walk up to someone and talk | Three.js · LiveKit · Supabase |
-| **[Ops Log AI](https://opslog.n3xus.dev)** | Flight logs, fuel receipts and maintenance photos → human-reviewed records | TypeScript · Firebase · LLMs |
-| **[status.n3xus.dev](https://status.n3xus.dev)** | Public status of every service, database, link and the power supply | Prometheus · Cloudflare Workers |
+| Project | What it does |
+|---|---|
+| **[CyberJust](https://cyberjus.org)** · [repo](https://github.com/Samurai33/CyberJust) | Podcast and site on real Brazilian cybercrime cases, AI-voiced, on 6 platforms<br><sub>Next.js · Python · Whisper</sub> |
+| **[Diário de Bordo](https://db.n3xus.dev)** | Pilot logbook with digital signature (ANAC Res. 458/2017), multi-tenant, LGPD by design<br><sub>Next.js · Fastify · Supabase</sub> |
+| **[Together](https://together.n3xus.dev)** | 3D office for remote teams: walk up to someone and talk<br><sub>Three.js · LiveKit · Supabase</sub> |
+| **[Ops Log AI](https://opslog.n3xus.dev)** | Flight logs, fuel receipts and maintenance photos → human-reviewed records<br><sub>TypeScript · Firebase · LLMs</sub> |
+| **[status.n3xus.dev](https://status.n3xus.dev)** | Public status of every service, database, link and the power supply<br><sub>Prometheus · Cloudflare Workers</sub> |
 
 ## How it runs
 
