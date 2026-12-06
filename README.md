@@ -63,61 +63,16 @@ Security-first · Evidence-driven · Human-in-the-loop · Production is a gate, 
 | **[GreenPulse](https://greenpulse-pi.vercel.app)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>greenpulse-pi.vercel.app</sub> | Datacenter energy, carbon and SRE health monitoring · [repo](https://github.com/Samurai33/GreenPulse) | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=chartdotjs&logoColor=white) |
 | **[VolTera](https://voltera-dash.vercel.app)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>voltera-dash.vercel.app</sub> | Solar generation dashboard from a green edge-computing study | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
 
-### Community — Marola
+### Game servers — Marola community
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[Marola RP](https://www.marolaroleplay.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>marolaroleplay.com.br</sub> | GTA RP city on FiveM with whitelist, living economy and law & crime careers | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![FiveM](https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=fivem&logoColor=white) |
-| **[Marola Guerra Z](https://marolaguerraz.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>marolaguerraz.n3xus.dev</sub> | FiveM survival RPG with infected: 426 items, 8 classes, contested territory | ![FiveM](https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=fivem&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) |
-| **[Marola Rob Run](https://servers.fivem.net/servers/detail/98zz65e)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>servers.fivem.net</sub> | FiveM cops & robbers: heists, chases and direct PvP | ![FiveM](https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=fivem&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) |
-| **[MarolaOT](https://marolaot.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>marolaot.com.br</sub> | OpenTibia server with 3 worlds, own Helper, Task Club and Market | ![Canary](https://img.shields.io/badge/Canary-7B3F00?style=flat-square&logo=php&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) |
+Live status pulled straight from each server (refreshes every few minutes).
 
-### Clients
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[Obra Pronta](https://obras.n3xushost.app)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>obras.n3xushost.app</sub> | Construction management: budget, stock, purchasing, schedule, site diary and finance | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
-| **[Raquel Garcia Cakes](https://raquelgarciacakes.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>raquelgarciacakes.com.br</sub> | Corporate-event bakery: clients review, approve and track proposals online | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
-| **[One Moment](https://onemoment.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>onemoment.com.br</sub> | Branding & audiovisual studio site, hosted and maintained on the N3XUS cloud | ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Coolify](https://img.shields.io/badge/Coolify-6B16ED?style=flat-square&logo=coolify&logoColor=white) |
-| **[Nazza Informática](https://nazza-os.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>nazza-os.n3xus.dev</sub> | Internal service-desk system for a tech repair shop (staff only) | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
-
-## The infrastructure behind it
-
-A small production lab, run like a real one:
-
-- **Compute** — Proxmox VE on a Dell R730 + a self-built X99 node, running the whole collection above
-- **Deploy** — Coolify (self-hosted PaaS), Docker, deploy keys per app, nightly vzdump + encrypted off-site backups to Cloudflare R2
-- **Edge & access** — Cloudflare Tunnel, Access (Zero Trust) and Workers in front of everything; no open ports
-- **Observability** — Prometheus + Alertmanager: 100+ health checks and 120+ alert rules for hosts, VMs, apps, MikroTik and UPS, alerting Telegram 24/7 ([open-sourced](https://github.com/Samurai33/n3xus-lab-observability))
-- **Power** — UPS monitored via NUT + diesel generator, so "online" survives a blackout
-
-## Open source you can inspect
-
-| Project | What you can verify in the repo |
-|---|---|
-| **[n3xus-lab-observability](https://github.com/Samurai33/n3xus-lab-observability)** | The lab's monitoring stack, sanitized · 71 Prometheus alert rules tuned on real incidents · read-only Proxmox & MikroTik · NUT/vzdump/Docker collectors · gitleaks-checked · Docker Compose quickstart |
-| **[CyberJust](https://github.com/Samurai33/CyberJust)** | Unit + E2E tests · `SECURITY.md` · 200+ issues & PRs with conventional commits · rate-limiter XFF-bypass fix · hardened headers |
-| **[n3xus-video-factory](https://github.com/Samurai33/n3xus-video-factory)** | Self-hosted agentic video pipeline · n8n control plane · Docker Compose · human review gates |
-| **[Data Sentinel](https://github.com/Samurai33/delduque-data-sentinel)** | Streamlit dashboard over a sensitive Google Sheet · read-only Drive service account · Plotly · Docker |
-| **[GreenPulse](https://github.com/Samurai33/GreenPulse)** | Datacenter energy & SRE dashboard · `SECURITY.md` / `CONTRIBUTING.md` · explicit demo-data boundaries |
-
-## Security work
-
-Client confidentiality — walkthroughs available on request.
-
-- **Public-sector security assessment (2026)** — authorized recon & vulnerability assessment with sanitized, hash-verified evidence and a remediation roadmap
-- **Hardening in production** — every system above sits behind Cloudflare Access/Tunnel, with LGPD-driven data minimization and audited secrets
-
-## Now shipping
-
-<!-- SHIPPING:START -->
-| Repository | What it is | Stack | Last push |
-|---|---|---|---|
-| [MarolaOT-Scripts](https://github.com/Samurai33/MarolaOT-Scripts) | Reproducible automation, diagnostics and safe maintenance for MarolaOT / OTClient / vBot 4.8 — backup, rollback, PowerShell CI. | Python | today |
-| [VoltEra-Nexus-The-Energy-Consciousness-Protocol](https://github.com/Samurai33/VoltEra-Nexus-The-Energy-Consciousness-Protocol) | Interactive digital-art experience connecting clean energy, decentralized infrastructure and speculative technology. | TypeScript | today |
-| [GreenPulse](https://github.com/Samurai33/GreenPulse) | Sustainable datacenter monitoring for energy, carbon impact, SRE health and idle-resource optimization. | TypeScript | today |
-| [CyberJust](https://github.com/Samurai33/CyberJust) | Cybersecurity media and education experience exploring Brazilian cybercrime cases, specialists and digital protection. | Python | today |
-| [n3xus-lab-observability](https://github.com/Samurai33/n3xus-lab-observability) | Prometheus + Alertmanager monitoring for a self-hosted Proxmox lab: UPS (NUT), IPMI, vzdump backups, Docker, MikroTik (MKTXP), ICMP uplink probes and Proxmox→Telegram notifications. | Python | 1mo ago |
+| Server | What it is | Live | |
+|---|---|---|:---:|
+| **[Marola RP](https://www.marolaroleplay.com.br)** | GTA RP city on FiveM with whitelist, living economy and law & crime careers | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus-api.marolaroleplay.com.br%2Fstatus&query=%24.state&label=status&color=2EA043&style=flat-square" alt="status"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus-api.marolaroleplay.com.br%2Fstatus&query=%24.players.current&label=players%20online&color=14B8A6&style=flat-square" alt="players"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus-api.marolaroleplay.com.br%2Fstatus&query=%24.uptime7d&label=uptime%207d&color=0B1220&style=flat-square&suffix=%25" alt="uptime"> | [![Marola RP](https://img.shields.io/badge/Join-F40552?style=for-the-badge&logo=fivem&logoColor=white)](https://cfx.re/join/pgayggm) |
+| **[Marola Rob Run](https://servers.fivem.net/servers/detail/98zz65e)** | FiveM cops & robbers: heists, chases and direct PvP — no mandatory RP | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ffrontend.cfx-services.net%2Fapi%2Fservers%2Fsingle%2F98zz65e&query=%24.Data.clients&label=players%20online&color=14B8A6&style=flat-square" alt="players"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ffrontend.cfx-services.net%2Fapi%2Fservers%2Fsingle%2F98zz65e&query=%24.Data.sv_maxclients&label=slots&color=0B1220&style=flat-square" alt="slots"> | [![Marola Rob Run](https://img.shields.io/badge/Join-F40552?style=for-the-badge&logo=fivem&logoColor=white)](https://cfx.re/join/98zz65e) |
+| **[MarolaOT](https://marolaot.com.br)** | OpenTibia server — 3 worlds (Atlantica, Pacifica, Indica), own Helper, Task Club and Market | <img src="https://img.shields.io/website?url=https%3A%2F%2Fmarolaot.com.br&label=status&up_message=online&down_message=offline&up_color=2EA043&style=flat-square" alt="site"> <img src="https://img.shields.io/badge/worlds-3-14B8A6?style=flat-square" alt="worlds"> | [![MarolaOT](https://img.shields.io/badge/Play-7B3F00?style=for-the-badge)](https://marolaot.com.br) |
+| **[Marola Guerra Z](https://marolaguerraz.n3xus.dev)** | FiveM survival RPG with infected: 426 items, 8 classes, contested territory | <img src="https://img.shields.io/website?url=https%3A%2F%2Fmarolaguerraz.n3xus.dev&label=site&up_message=online&down_message=offline&up_color=2EA043&style=flat-square" alt="site"> | [![Marola Guerra Z](https://img.shields.io/badge/Visit-4B5320?style=for-the-badge&logo=fivem&logoColor=white)](https://marolaguerraz.n3xus.dev) |
 <!-- SHIPPING:END -->
 
 ## Tech stack
