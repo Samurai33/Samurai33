@@ -1,67 +1,66 @@
 <div align="center">
 
-![Samurai — Cybersecurity, AI Systems and Full-Stack Engineering](assets/samurai33_banner_github.png)
+<img src="assets/samurai33_banner_github.png" alt="Samurai — cybersecurity, AI systems and full-stack engineering" width="100%">
 
-### I build, secure and run software on my own infrastructure — and keep it online.
+**I build, secure and run software on my own infrastructure — and keep it online.**
 
-[![Website](https://img.shields.io/badge/n3xus.dev-0B1220?style=for-the-badge&logo=googlechrome&logoColor=14B8A6)](https://n3xus.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/th1rangel)
-[![Status](https://img.shields.io/badge/status.n3xus.dev-live-2EA043?style=for-the-badge&logo=statuspage&logoColor=white)](https://status.n3xus.dev)
-[![Email](https://img.shields.io/badge/contato%40n3xus.dev-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato@n3xus.dev)
+[n3xus.dev](https://n3xus.dev) · [status](https://status.n3xus.dev) · [LinkedIn](https://www.linkedin.com/in/th1rangel) · [contato@n3xus.dev](mailto:contato@n3xus.dev)
 
 </div>
 
-```console
-$ whoami
-Thiago "Samurai" Rangel — founder @N3xusD3v · São Paulo, BR
+I'm Thiago "Samurai" Rangel, founder of [N3XUS](https://github.com/N3xusD3v) in São Paulo. I ship web apps, AI tools and security work end to end — code, servers, monitoring and the 3 a.m. alert. Security-first, evidence-driven, and production is a gate, not a vibe.
 
-$ cat focus.txt
-Self-hosted platforms · DevOps & observability · Secure AI · AppSec & pentesting · LGPD
+## Now
 
-$ cat principles.txt
-Security-first · Evidence-driven · Human-in-the-loop · Production is a gate, not a vibe
-```
+<sub>Updated December 2026</sub>
+
+- **Together** — a 3D virtual office with spatial voice; the native iPhone app is next.
+- **Diário de Bordo** — digital pilot logbook; the Android app is on its way to Google Play.
+- **cAIm** — AI intelligence console that writes analyst-style briefs from live GDELT and CISA data.
 
 ## Live in production
 
-Things you can open right now, running on infrastructure I built and operate.
-
-| | What it is | Built with |
+| Project | What it does | Built with |
 |---|---|---|
-| **[CyberJust](https://cyberjus.org)** · [repo](https://github.com/Samurai33/CyberJust) | Cybersecurity media & education about real Brazilian cybercrime cases, with an AI-voiced podcast pipeline | Next.js · TypeScript · Vitest · Playwright · Python (Whisper) |
-| **[status.n3xus.dev](https://status.n3xus.dev)** | Public status page for the N3XUS lab — services, databases, network and power | Prometheus · Alertmanager · Cloudflare Workers |
-| **[Ops Log AI](https://opslog.n3xus.dev)** | AI-assisted aviation operations: flight logs, fuel receipts and maintenance images → human-reviewed records | TypeScript · Firebase · LLM extraction |
-| **[n3xus.dev](https://n3xus.dev)** | Company site in 4 languages, including RTL Hebrew and Arabic | Astro · Tailwind · Cloudflare Pages |
+| **[CyberJust](https://cyberjus.org)** · [repo](https://github.com/Samurai33/CyberJust) | Podcast and site on real Brazilian cybercrime cases, AI-voiced, on 6 platforms | Next.js · Python · Whisper |
+| **[Diário de Bordo](https://db.n3xus.dev)** | Pilot logbook with digital signature (ANAC Res. 458/2017), multi-tenant, LGPD by design | Next.js · Fastify · Supabase |
+| **[Together](https://together.n3xus.dev)** | 3D office for remote teams: walk up to someone and talk | Three.js · LiveKit · Supabase |
+| **[Ops Log AI](https://opslog.n3xus.dev)** | Flight logs, fuel receipts and maintenance photos → human-reviewed records | TypeScript · Firebase · LLMs |
+| **[status.n3xus.dev](https://status.n3xus.dev)** | Public status of every service, database, link and the power supply | Prometheus · Cloudflare Workers |
 
-## The infrastructure behind it
+## How it runs
 
-A small production lab, run like a real one:
+- **Compute:** Proxmox on a Dell R730 plus a self-built X99 node; apps deployed with Coolify and Docker.
+- **Edge:** Cloudflare Tunnel, Access and Workers in front of everything — no open ports.
+- **Watch:** 100+ health checks and 120+ alert rules feeding Telegram, 24/7 ([sanitized version is open source](https://github.com/Samurai33/n3xus-lab-observability)).
+- **Power:** UPS on NUT plus a diesel generator, so "online" survives a blackout.
 
-- **Compute** — Proxmox VE on a Dell R730 + a self-built X99 node — ~40 monitored VMs, containers and apps
-- **Deploy** — Coolify (self-hosted PaaS), Docker, deploy keys per app, nightly vzdump + off-site backups to Cloudflare R2
-- **Edge & access** — Cloudflare Tunnel, Access (Zero Trust) and Workers in front of everything; nothing exposed directly
-- **Observability** — Prometheus, Alertmanager and exporters for hosts, VMs, MikroTik routers and UPS; alerts to Telegram 24/7 ([open-sourced](https://github.com/Samurai33/n3xus-lab-observability))
-- **Power** — UPS monitored via NUT + diesel generator, so "online" survives a blackout
+<details>
+<summary><b>Architecture</b></summary>
 
-## Open source you can inspect
+```mermaid
+flowchart LR
+  U([Users]) --> CF[Cloudflare<br/>Tunnel · Access · Workers]
+  CF --> PX[Proxmox<br/>Dell R730 + X99]
+  PX --> CO[Coolify apps<br/>Docker]
+  PX --> DB[(Postgres · Supabase)]
+  PM[Prometheus] -. scrapes .-> PX
+  PM --> AM[Alertmanager] --> TG([Telegram])
+  UPS[UPS + generator] -. NUT .-> PM
+  PX -. nightly backup .-> R2[(Cloudflare R2)]
+```
 
-| Project | What you can verify in the repo |
-|---|---|
-| **[n3xus-lab-observability](https://github.com/Samurai33/n3xus-lab-observability)** | The lab's monitoring stack, sanitized · 71 Prometheus alert rules tuned on real incidents · read-only Proxmox & MikroTik · NUT/vzdump/Docker collectors · gitleaks-checked · Docker Compose quickstart |
-| **[CyberJust](https://github.com/Samurai33/CyberJust)** | Unit + E2E tests · `SECURITY.md` · 185+ issues & PRs with conventional commits · rate-limiter XFF-bypass fix · hardened headers |
-| **[n3xus-video-factory](https://github.com/Samurai33/n3xus-video-factory)** | Self-hosted agentic video pipeline · n8n control plane · Docker Compose validated in CI · human review gates |
-| **[Data Sentinel](https://github.com/Samurai33/delduque-data-sentinel)** | Streamlit dashboard over a sensitive Google Sheet · read-only Drive service account · Plotly · Docker |
-| **[GreenPulse](https://github.com/Samurai33/GreenPulse)** | Datacenter energy & SRE dashboard · CI · `SECURITY.md` / `CONTRIBUTING.md` · explicit demo-data boundaries |
+</details>
 
-## Private work
+## Open source
 
-Client or product confidentiality — architecture walkthroughs available on request.
+- **[n3xus-lab-observability](https://github.com/Samurai33/n3xus-lab-observability)** — this lab's monitoring stack, sanitized: Proxmox, MikroTik, UPS and backup checks, Docker Compose quickstart.
+- **[CyberJust](https://github.com/Samurai33/CyberJust)** — unit and E2E tests, `SECURITY.md`, 200+ issues and PRs with conventional commits.
+- **[n3xus-video-factory](https://github.com/Samurai33/n3xus-video-factory)** — self-hosted agentic video pipeline with human review gates.
 
-- **🛡️ CPTS Report AI** — self-hosted pentest workspace: authorized scope, evidence, CVSS, compliance mapping, human-reviewed AI reporting
-- **🔎 Public-sector security assessment (2026)** — authorized recon & vulnerability assessment with sanitized, hash-verified evidence and a remediation roadmap
-- **✈️ n3xs-db** — electronic pilot logbook with digital signature (ANAC Res. 458/2017), multi-tenant, LGPD by design
-
-## Now shipping
+<details>
+<summary><b>Recently pushed</b> · refreshed daily</summary>
+<br>
 
 <!-- SHIPPING:START -->
 | Repository | What it is | Stack | Last push |
@@ -73,39 +72,30 @@ Client or product confidentiality — architecture walkthroughs available on req
 | [n3xus-lab-observability](https://github.com/Samurai33/n3xus-lab-observability) | Prometheus + Alertmanager monitoring for a self-hosted Proxmox lab: UPS (NUT), IPMI, vzdump backups, Docker, MikroTik (MKTXP), ICMP uplink probes and Proxmox→Telegram notifications. | Python | 1mo ago |
 <!-- SHIPPING:END -->
 
+</details>
+
 <details>
-<summary><b>Technology map</b></summary>
+<summary><b>Toolbox</b></summary>
 <br>
 
 | Layer | Tools |
 |---|---|
-| Infra & platform | Proxmox VE, Linux, Docker, Coolify, Cloudflare (Tunnel, Access, Workers, R2), MikroTik |
-| Observability | Prometheus, Alertmanager, MKTXP, NUT, Telegram alerting |
-| Frontend | TypeScript, React, Next.js, Astro, Vite, Tailwind CSS |
-| Backend & APIs | Node.js, Python, FastAPI, Supabase, PostgreSQL, Redis, webhooks |
-| AI | LLM integrations & agents, structured extraction, Whisper, local embeddings, voice pipelines |
-| Security | Threat modeling, OWASP ASVS/Top 10, CVSS, recon, evidence integrity, LGPD |
-| Delivery | Git, Vitest, Playwright, Dockerized local CI, technical documentation |
+| Infra | Proxmox VE, Linux, Docker, Coolify, Cloudflare, MikroTik |
+| Observability | Prometheus, Alertmanager, NUT, Telegram |
+| Frontend | TypeScript, React, Next.js, Astro, Three.js, Tailwind |
+| Backend | Node.js, Python, Fastify, FastAPI, Supabase, PostgreSQL |
+| AI | LLM agents, structured extraction, Whisper, voice pipelines |
+| Security | Threat modeling, OWASP ASVS, CVSS, recon, LGPD |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,cloudflare,prometheus,ts,react,nextjs,astro,nodejs,python,fastapi,supabase,postgres&perline=7" alt="Core technology stack" />
-</p>
 </details>
 
-## Activity
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="metrics/contributions-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="metrics/contributions.svg" />
-  <img src="metrics/contributions.svg" alt="Contribution graph — generated daily by this repo's own workflow" />
+  <source media="(prefers-color-scheme: dark)" srcset="metrics/contributions-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="metrics/contributions.svg">
+  <img src="metrics/contributions.svg" alt="Contribution graph, regenerated daily by this repo's workflow">
 </picture>
 
-## Beyond the terminal
+Off-screen I'm a helicopter flight instructor and a DJ: checklists and calm under pressure from one, timing and reading the room from the other.
 
-Helicopter flight instructor and DJ. Aviation taught me checklists, risk awareness and calm decisions under pressure; music taught me timing and how to read a live system. Both shape how I run production.
-
-<div align="center">
-
-**Need something built, secured or kept online?** → [contato@n3xus.dev](mailto:contato@n3xus.dev)
-
-</div>
+> [!TIP]
+> Need something built, secured or kept online? Write to [contato@n3xus.dev](mailto:contato@n3xus.dev).
