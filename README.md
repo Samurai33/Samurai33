@@ -31,57 +31,57 @@ $ cat principles.txt
 Security-first · Evidence-driven · Human-in-the-loop · Production is a gate, not a vibe
 ```
 
-## 🚀 Live in production
+## Live in production
 
-**26 systems** I built and keep running — every badge opens the real site. Full collection: **[n3xus.dev/projetos](https://n3xus.dev/projetos/)**
+**26 systems** I built and keep running — click any project to open the real site. Full collection: **[n3xus.dev/projetos](https://n3xus.dev/projetos/)**
 
 ### Products
 
-| Project | What it is | Stack | |
-|---|---|---|:---:|
-| **Diário de Bordo** | Electronic pilot logbook with ANAC Res. 458/2017 signature, LGPD by design — web + native iPhone app | Next.js · Swift | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://db.n3xus.dev) |
-| **Samurai Eye** | Real-time global intelligence: conflicts, markets, military activity and OSINT on one live map | deck.gl · MapLibre | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://eye.n3xus.dev) |
-| **cAIm** | Predictive AI intelligence: risks before escalation, live answers on events, regions and trends | React · Three.js · AI | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://caim.n3xus.dev) |
-| **Together** | 3D virtual office and social world — walk, meet and talk by proximity with voice, screen and chat | Three.js · LiveKit | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://together.n3xus.dev) |
-| **N3XUS Design** | Multiplayer design canvas for people and AI agents — real HTML screens, edited live or over MCP | React · MCP | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://design.n3xus.dev) |
-| **Saldato** | Event suppliers get paid on time: contract + Pix Automático installments with invoices | Next.js · Supabase | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://saldato.n3xus.dev) |
-| **N3XUS Eventos** | Integrated management for DJ, sound and lighting production companies | React · Supabase | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://eventos.n3xus.dev) |
-| **Ops Log AI** | Aviation ops: AI extraction of flight logs, fuel receipts and maintenance records | React · Firebase · AI | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://opslog.n3xus.dev) |
-| **Nimb** | IFR rating prep for ANAC (RBAC 61/91) with mock exams and a 15-day study plan | PWA | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://nimb.n3xus.dev) |
-| **FPVerso** | Brazil's FPV pilot network: pilot passport, hangar and community | Next.js · Supabase | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://fpverso.com.br) |
-| **Ralli** | Operations platform for racket-sports coaches and clubs | Next.js | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://ralli.n3xus.dev) |
-| **N3XUS Gym** | Weekly plan, guided workouts and 1RM on a private server, passkey login, invite only | React · Passkey | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://gym.n3xus.dev) |
-| **N3XUS Pixel Packs** | Top-down fantasy & cyberpunk pixel art for games, sold on itch.io (free starter pack) | Pixel art · Godot | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://samura133.itch.io) |
+| Project | What it is | Stack |
+|---|---|---|
+| **[Diário de Bordo](https://db.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>db.n3xus.dev</sub> | Electronic pilot logbook with ANAC Res. 458/2017 signature, LGPD by design — web + native iPhone app | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
+| **[Samurai Eye](https://eye.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>eye.n3xus.dev</sub> | Real-time global intelligence: conflicts, markets, military activity and OSINT on one live map | ![deck.gl](https://img.shields.io/badge/deck.gl-1F2937?style=flat-square&logo=uber&logoColor=white) ![MapLibre](https://img.shields.io/badge/MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white) |
+| **[cAIm](https://caim.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>caim.n3xus.dev</sub> | Predictive AI intelligence: risks before escalation, live answers on events, regions and trends | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![AI](https://img.shields.io/badge/AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
+| **[Together](https://together.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>together.n3xus.dev</sub> | 3D virtual office and social world — walk, meet and talk by proximity with voice, screen and chat | ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![LiveKit](https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square&logo=livekit&logoColor=white) |
+| **[N3XUS Design](https://design.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>design.n3xus.dev</sub> | Multiplayer design canvas for people and AI agents — real HTML screens, edited live or over MCP | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=claude&logoColor=white) |
+| **[Saldato](https://saldato.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>saldato.n3xus.dev</sub> | Event suppliers get paid on time: contract + Pix Automático installments with invoices | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **[N3XUS Eventos](https://eventos.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>eventos.n3xus.dev</sub> | Integrated management for DJ, sound and lighting production companies | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **[Ops Log AI](https://opslog.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>opslog.n3xus.dev</sub> | Aviation ops: AI extraction of flight logs, fuel receipts and maintenance records | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![AI](https://img.shields.io/badge/AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) |
+| **[Nimb](https://nimb.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>nimb.n3xus.dev</sub> | IFR rating prep for ANAC (RBAC 61/91) with mock exams and a 15-day study plan | ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) |
+| **[FPVerso](https://fpverso.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>fpverso.com.br</sub> | Brazil's FPV pilot network: pilot passport, hangar and community | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **[Ralli](https://ralli.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>ralli.n3xus.dev</sub> | Operations platform for racket-sports coaches and clubs | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
+| **[N3XUS Gym](https://gym.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>gym.n3xus.dev</sub> | Weekly plan, guided workouts and 1RM on a private server, passkey login, invite only | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Passkey](https://img.shields.io/badge/Passkey-3423A6?style=flat-square&logo=fidoalliance&logoColor=white) |
+| **[N3XUS Pixel Packs](https://samura133.itch.io)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>samura133.itch.io</sub> | Top-down fantasy & cyberpunk pixel art for games, sold on itch.io (free starter pack) | ![Pixel art](https://img.shields.io/badge/Pixel_art-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white) ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white) |
 
 ### Personal & lab
 
-| Project | What it is | Stack | |
-|---|---|---|:---:|
-| **CyberJust** | Media & education on real Brazilian cybercrime cases — AI-voiced podcast on 6 platforms · [repo](https://github.com/Samurai33/CyberJust) | Astro · Python | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://cyberjus.org) |
-| **N3xus Code** | My own UI for coding agents on opencode: attachments and automatic model fallback | React · Hono | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://code.n3xus.dev) |
-| **RŌNIN** | ASCII-art 3D world lab in the browser — its valley became a floor of Together | Three.js · WebGL | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://ronin.n3xus.dev) |
-| **GreenPulse** | Datacenter energy, carbon and SRE health monitoring · [repo](https://github.com/Samurai33/GreenPulse) | React · Recharts | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://greenpulse-pi.vercel.app) |
-| **VolTera** | Solar generation dashboard from a green edge-computing study | Next.js | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://voltera-dash.vercel.app) |
+| Project | What it is | Stack |
+|---|---|---|
+| **[CyberJust](https://cyberjus.org)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>cyberjus.org</sub> | Media & education on real Brazilian cybercrime cases — AI-voiced podcast on 6 platforms · [repo](https://github.com/Samurai33/CyberJust) | ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **[N3xus Code](https://code.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>code.n3xus.dev</sub> | My own UI for coding agents on opencode: attachments and automatic model fallback | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white) |
+| **[RŌNIN](https://ronin.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>ronin.n3xus.dev</sub> | ASCII-art 3D world lab in the browser — its valley became a floor of Together | ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) |
+| **[GreenPulse](https://greenpulse-pi.vercel.app)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>greenpulse-pi.vercel.app</sub> | Datacenter energy, carbon and SRE health monitoring · [repo](https://github.com/Samurai33/GreenPulse) | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=chartdotjs&logoColor=white) |
+| **[VolTera](https://voltera-dash.vercel.app)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>voltera-dash.vercel.app</sub> | Solar generation dashboard from a green edge-computing study | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
 
 ### Community — Marola
 
-| Project | What it is | Stack | |
-|---|---|---|:---:|
-| **Marola RP** | GTA RP city on FiveM with whitelist, living economy and law & crime careers | React · FiveM | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://www.marolaroleplay.com.br) |
-| **Marola Guerra Z** | FiveM survival RPG with infected: 426 items, 8 classes, contested territory | FiveM · Lua | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://marolaguerraz.n3xus.dev) |
-| **Marola Rob Run** | FiveM cops & robbers: heists, chases and direct PvP | FiveM · MariaDB | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://servers.fivem.net/servers/detail/98zz65e) |
-| **MarolaOT** | OpenTibia server with 3 worlds, own Helper, Task Club and Market | Canary · PHP | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://marolaot.com.br) |
+| Project | What it is | Stack |
+|---|---|---|
+| **[Marola RP](https://www.marolaroleplay.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>marolaroleplay.com.br</sub> | GTA RP city on FiveM with whitelist, living economy and law & crime careers | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![FiveM](https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=fivem&logoColor=white) |
+| **[Marola Guerra Z](https://marolaguerraz.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>marolaguerraz.n3xus.dev</sub> | FiveM survival RPG with infected: 426 items, 8 classes, contested territory | ![FiveM](https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=fivem&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) |
+| **[Marola Rob Run](https://servers.fivem.net/servers/detail/98zz65e)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>servers.fivem.net</sub> | FiveM cops & robbers: heists, chases and direct PvP | ![FiveM](https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=fivem&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) |
+| **[MarolaOT](https://marolaot.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>marolaot.com.br</sub> | OpenTibia server with 3 worlds, own Helper, Task Club and Market | ![Canary](https://img.shields.io/badge/Canary-7B3F00?style=flat-square&logo=php&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) |
 
 ### Clients
 
-| Project | What it is | Stack | |
-|---|---|---|:---:|
-| **Obra Pronta** | Construction management: budget, stock, purchasing, schedule, site diary and finance | Next.js | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://obras.n3xushost.app) |
-| **Raquel Garcia Cakes** | Corporate-event bakery: clients review, approve and track proposals online | Next.js · Supabase | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://raquelgarciacakes.com.br) |
-| **One Moment** | Branding & audiovisual studio site, hosted and maintained on the N3XUS cloud | WordPress · Coolify | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://onemoment.com.br) |
-| **Nazza Informática** | Internal service-desk system for a tech repair shop (staff only) | Next.js | [![live](https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square)](https://nazza-os.n3xus.dev) |
+| Project | What it is | Stack |
+|---|---|---|
+| **[Obra Pronta](https://obras.n3xushost.app)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>obras.n3xushost.app</sub> | Construction management: budget, stock, purchasing, schedule, site diary and finance | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
+| **[Raquel Garcia Cakes](https://raquelgarciacakes.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>raquelgarciacakes.com.br</sub> | Corporate-event bakery: clients review, approve and track proposals online | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **[One Moment](https://onemoment.com.br)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>onemoment.com.br</sub> | Branding & audiovisual studio site, hosted and maintained on the N3XUS cloud | ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Coolify](https://img.shields.io/badge/Coolify-6B16ED?style=flat-square&logo=coolify&logoColor=white) |
+| **[Nazza Informática](https://nazza-os.n3xus.dev)**<br><img src="https://img.shields.io/badge/%E2%97%8F%20live-2EA043?style=flat-square" alt="live"> <sub>nazza-os.n3xus.dev</sub> | Internal service-desk system for a tech repair shop (staff only) | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) |
 
-## 🏗️ The infrastructure behind it
+## The infrastructure behind it
 
 A small production lab, run like a real one:
 
@@ -91,7 +91,7 @@ A small production lab, run like a real one:
 - **Observability** — Prometheus + Alertmanager: 100+ health checks and 120+ alert rules for hosts, VMs, apps, MikroTik and UPS, alerting Telegram 24/7 ([open-sourced](https://github.com/Samurai33/n3xus-lab-observability))
 - **Power** — UPS monitored via NUT + diesel generator, so "online" survives a blackout
 
-## 🔓 Open source you can inspect
+## Open source you can inspect
 
 | Project | What you can verify in the repo |
 |---|---|
@@ -101,14 +101,14 @@ A small production lab, run like a real one:
 | **[Data Sentinel](https://github.com/Samurai33/delduque-data-sentinel)** | Streamlit dashboard over a sensitive Google Sheet · read-only Drive service account · Plotly · Docker |
 | **[GreenPulse](https://github.com/Samurai33/GreenPulse)** | Datacenter energy & SRE dashboard · `SECURITY.md` / `CONTRIBUTING.md` · explicit demo-data boundaries |
 
-## 🛡️ Security work
+## Security work
 
 Client confidentiality — walkthroughs available on request.
 
 - **Public-sector security assessment (2026)** — authorized recon & vulnerability assessment with sanitized, hash-verified evidence and a remediation roadmap
 - **Hardening in production** — every system above sits behind Cloudflare Access/Tunnel, with LGPD-driven data minimization and audited secrets
 
-## ⚡ Now shipping
+## Now shipping
 
 <!-- SHIPPING:START -->
 | Repository | What it is | Stack | Last push |
@@ -120,7 +120,7 @@ Client confidentiality — walkthroughs available on request.
 | [n3xus-lab-observability](https://github.com/Samurai33/n3xus-lab-observability) | Prometheus + Alertmanager monitoring for a self-hosted Proxmox lab: UPS (NUT), IPMI, vzdump backups, Docker, MikroTik (MKTXP), ICMP uplink probes and Proxmox→Telegram notifications. | Python | 1mo ago |
 <!-- SHIPPING:END -->
 
-## 🧰 Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -141,7 +141,7 @@ Client confidentiality — walkthroughs available on request.
 
 </div>
 
-## 📈 Activity
+## Activity
 
 <div align="center">
 
@@ -159,7 +159,7 @@ Client confidentiality — walkthroughs available on request.
 
 </div>
 
-## ✈️ Beyond the terminal
+## Beyond the terminal
 
 Helicopter flight instructor and DJ. Aviation taught me checklists, risk awareness and calm decisions under pressure; music taught me timing and how to read a live system. Both shape how I run production.
 
